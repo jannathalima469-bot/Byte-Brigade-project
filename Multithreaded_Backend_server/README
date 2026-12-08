@@ -1,0 +1,79 @@
+Byte Brigade – Multithreaded Backend Server
+
+Project Description
+
+Byte Brigade is a multithreaded backend server developed using C++ and Linux socket programming. It handles multiple client requests using a thread pool and serves HTML pages through HTTP GET requests.
+
+Technologies Used
+
+- C++
+- Linux
+- TCP Socket Programming
+- POSIX Threads
+- HTTP
+
+Features
+
+1. TCP server running on port 8080
+2. Thread pool with 4 worker threads
+3. HTTP GET request handling
+4. HTML page serving
+5. Custom 404 error page
+6. Server status endpoint ("/status")
+7. Thread-safe logging
+8. Multiple client request handling
+9. Graceful shutdown
+
+Project Structure
+
+Multithreaded_Backend_Server/
+├── src/
+│   ├── main.cpp
+│   ├── thread_pool.cpp
+│   └── client.cpp
+├── include/
+│   ├── thread_pool.h
+│   └── server.h
+├── www/
+│   ├── index.html
+│   ├── dashboard.html
+│   └── 404.html
+├── logs/
+│   └── server.log
+├── screenshots/
+└── README.md
+
+Testing
+
+The following tests were performed successfully:
+
+- Server connection tested using "curl".
+- Home page and dashboard page tested.
+- Server status endpoint tested.
+- Custom 404 error page tested.
+- Multiple simultaneous requests tested.
+- Log file checked successfully.
+
+Compilation
+
+Run the following command from the project directory:
+
+g++ -std=c++17 -Iinclude src/main.cpp src/thread_pool.cpp -o server -pthread
+
+Run
+
+./server
+
+Access the Server
+
+Open the following addresses in a browser:
+
+- Home: "http://127.0.0.1:8080/"
+- Dashboard: "http://127.0.0.1:8080/dashboard.html"
+- Status: "http://127.0.0.1:8080/status"
+
+TeamA
+
+Project Name: Byte Brigade
+Project: Multithreaded Backend Server
+

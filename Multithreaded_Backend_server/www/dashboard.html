@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Byte Brigade | Dashboard</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #080d1c;
+    color: white;
+    min-height: 100vh;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    border-bottom: 1px solid #26334d;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #43e5ff;
+}
+
+nav a {
+    color: #cbd5e1;
+    text-decoration: none;
+    margin-left: 25px;
+}
+
+nav a:hover {
+    color: #43e5ff;
+}
+
+.hero {
+    padding: 65px 8% 35px;
+}
+
+.hero small {
+    color: #43e5ff;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin: 18px 0;
+}
+
+.hero p {
+    color: #9caec9;
+    line-height: 1.7;
+}
+
+.status {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 10px 18px;
+    border: 1px solid #20d9a0;
+    border-radius: 25px;
+    color: #20d9a0;
+}
+
+.container {
+    padding: 20px 8% 60px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: linear-gradient(145deg, #172541, #10192d);
+    border: 1px solid #293c5e;
+    border-radius: 16px;
+    padding: 25px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    border-color: #43e5ff;
+}
+
+.card span {
+    font-size: 30px;
+}
+
+.card h2 {
+    margin: 15px 0 8px;
+    color: #43e5ff;
+}
+
+.card p {
+    color: #a9b8d0;
+}
+
+.section-title {
+    margin: 45px 0 20px;
+    font-size: 25px;
+}
+
+.info {
+    background: #111d34;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #293c5e;
+    line-height: 2;
+    color: #cbd5e1;
+}
+
+.info strong {
+    color: #43e5ff;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #8494ad;
+    border-top: 1px solid #26334d;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">BYTE BRIGADE</div>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="/dashboard.html">Dashboard</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <small>OPERATING SYSTEM PROJECT</small>
+
+    <h1>Server Control Dashboard</h1>
+
+    <p>
+        Welcome to Byte Brigade's Multithreaded Backend Server.
+        Monitor server information and explore its core features.
+    </p>
+
+    <div class="status">● SERVER DASHBOARD</div>
+</section>
+
+<main class="container">
+
+    <div class="cards">
+
+        <div class="card">
+            <span>🌐</span>
+            <h2>8080</h2>
+            <p>Server Port</p>
+        </div>
+
+        <div class="card">
+            <span>⚙️</span>
+            <h2>04</h2>
+            <p>Worker Threads</p>
+        </div>
+
+        <div class="card">
+            <span>🔗</span>
+            <h2>TCP</h2>
+            <p>Communication Protocol</p>
+        </div>
+
+        <div class="card">
+            <span>📡</span>
+            <h2>HTTP</h2>
+            <p>Request Handling</p>
+        </div>
+
+    </div>
+
+    <h2 class="section-title">Project Overview</h2>
+
+    <div class="info">
+        <p><strong>Project:</strong> Multithreaded Backend Server</p>
+        <p><strong>Team:</strong> Byte Brigade</p>
+        <p><strong>Language:</strong> C++</p>
+        <p><strong>Platform:</strong> Linux</p>
+        <p><strong>Architecture:</strong> Thread Pool</p>
+        <p><strong>Purpose:</strong> Handling multiple client requests efficiently.</p>
+    </div>
+
+    <h2 class="section-title">Core Features</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <span>👥</span>
+            <h2>Multithreading</h2>
+            <p>Handles multiple client connections.</p>
+        </div>
+
+        <div class="card">
+            <span>🔒</span>
+            <h2>Thread Safety</h2>
+            <p>Uses synchronization for shared resources.</p>
+        </div>
+
+        <div class="card">
+            <span>📝</span>
+            <h2>Logging</h2>
+            <p>Records server activities.</p>
+        </div>
+
+    </div>
+
+</main>
+
+<footer>
+    © 2026 Byte Brigade | Multithreaded Backend Server
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,113 @@
+[Fri Nov 27 18:00:56 2026] Server started
+[Fri Nov 27 18:02:02 2026] Request received from 127.0.0.1
+[Fri Nov 27 18:02:02 2026] Connection closed: 127.0.0.1
+[Fri Nov 27 18:04:22 2026] Request received from 127.0.0.1
+[Fri Nov 27 18:04:22 2026] Connection closed: 127.0.0.1
+[Fri Nov 27 18:08:35 2026] Request received from 127.0.0.1
+[Fri Nov 27 18:08:35 2026] Connection closed: 127.0.0.1
+[Fri Nov 27 18:17:42 2026] Request received from 127.0.0.1
+[Fri Nov 27 18:17:42 2026] Connection closed: 127.0.0.1
+[Fri Nov 27 18:20:08 2026] Server started
+[Fri Nov 27 18:25:31 2026] Server stopped
+[Fri Nov 27 18:30:53 2026] Server started
+[Fri Nov 27 18:31:59 2026] Request received from 127.0.0.1
+[Fri Nov 27 18:31:59 2026] Connection closed: 127.0.0.1
+[Fri Nov 27 18:33:15 2026] Request received from 127.0.0.1
+[Fri Nov 27 18:33:15 2026] Connection closed: 127.0.0.1
+[Fri Nov 27 18:39:15 2026] Request received from 127.0.0.1
+[Fri Nov 27 18:39:15 2026] Connection closed: 127.0.0.1
+[Fri Nov 27 18:40:28 2026] Request received from 127.0.0.1
+[Fri Nov 27 18:40:28 2026] Connection closed: 127.0.0.1
+[Fri Nov 27 18:46:20 2026] Server started
+[Fri Nov 27 18:47:17 2026] Request received from 127.0.0.1
+[Fri Nov 27 18:47:17 2026] Connection closed: 127.0.0.1
+[Fri Nov 27 18:50:31 2026] Request received from 127.0.0.1
+[Fri Nov 27 18:50:31 2026] Connection closed: 127.0.0.1
+[Fri Nov 27 18:50:31 2026] Request received from 127.0.0.1
+[Fri Nov 27 18:50:31 2026] Connection closed: 127.0.0.1
+[Fri Nov 27 18:50:31 2026] Request received from 127.0.0.1
+[Fri Nov 27 18:50:31 2026] Connection closed: 127.0.0.1
+[Fri Nov 27 18:50:31 2026] Request received from 127.0.0.1
+[Fri Nov 27 18:50:31 2026] Connection closed: 127.0.0.1
+[Fri Nov 27 18:50:31 2026] Request received from 127.0.0.1
+[Fri Nov 27 18:50:31 2026] Connection closed: 127.0.0.1
+[Fri Nov 27 18:50:31 2026] Request received from 127.0.0.1
+[Fri Nov 27 18:50:31 2026] Connection closed: 127.0.0.1
+[Fri Nov 27 18:50:31 2026] Request received from 127.0.0.1
+[Fri Nov 27 18:50:31 2026] Connection closed: 127.0.0.1
+[Fri Nov 27 18:50:31 2026] Request received from 127.0.0.1
+[Fri Nov 27 18:50:31 2026] Connection closed: 127.0.0.1
+[Fri Nov 27 18:50:31 2026] Request received from 127.0.0.1
+[Fri Nov 27 18:50:31 2026] Connection closed: 127.0.0.1
+[Fri Nov 27 18:50:31 2026] Request received from 127.0.0.1
+[Fri Nov 27 18:50:31 2026] Connection closed: 127.0.0.1
+[Fri Nov 27 19:06:00 2026] Server started
+[Fri Nov 27 19:06:53 2026] Request received from 127.0.0.1
+[Fri Nov 27 19:06:53 2026] Connection closed: 127.0.0.1
+[Fri Nov 27 19:09:55 2026] Server started
+[Fri Nov 27 19:11:10 2026] Request received from 127.0.0.1
+[Fri Nov 27 19:11:10 2026] Connection closed: 127.0.0.1
+[Fri Nov 27 19:13:03 2026] Request received from 127.0.0.1
+[Fri Nov 27 19:13:03 2026] Connection closed: 127.0.0.1
+[Fri Nov 27 19:14:38 2026] Request received from 127.0.0.1
+[Fri Nov 27 19:14:38 2026] Connection closed: 127.0.0.1
+[Fri Nov 27 19:52:21 2026] Request received from 127.0.0.1
+[Fri Nov 27 19:52:21 2026] Connection closed: 127.0.0.1
+[Sun Nov 29 05:34:36 2026] Server started
+[Sun Nov 29 05:38:42 2026] Server started
+[Sun Nov 29 05:40:19 2026] Request received from 127.0.0.1
+[Sun Nov 29 05:40:19 2026] Connection closed: 127.0.0.1
+[Sun Nov 29 05:40:19 2026] Request received from 127.0.0.1
+[Sun Nov 29 05:40:19 2026] Connection closed: 127.0.0.1
+[Sun Nov 29 06:03:36 2026] Server started
+[Sun Nov 29 06:05:10 2026] Request received from 127.0.0.1
+[Sun Nov 29 06:05:10 2026] Connection closed: 127.0.0.1
+Request received: GET /dashboard.html HTTP/1.1
+Request received: GET / HTTP/1.1
+Request received: GET /dashboard.html HTTP/1.1
+Request received: GET / HTTP/1.1
+Request received: GET /dashboard.html HTTP/1.1
+Request received: GET /status HTTP/1.1
+Request received: GET /dashboard.html HTTP/1.1
+Request received: GET /abc HTTP/1.1
+Request received: GET / HTTP/1.1
+Request received: GET / HTTP/1.1
+Request received: GET / HTTP/1.1
+Request received: GET / HTTP/1.1
+Request received: GET / HTTP/1.1
+Request received: GET / HTTP/1.1
+Request received: GET / HTTP/1.1
+Request received: GET / HTTP/1.1
+Request received: GET / HTTP/1.1
+Request received: GET / HTTP/1.1
+Request received: GET /dashboard.html HTTP/1.1
+Request received: GET /status HTTP/1.1
+Request received: GET /dashboard.html HTTP/1.1
+Request received: GET / HTTP/1.1
+Request received: GET /dashboard.html HTTP/1.1
+Request received: GET /dashboard.status HTTP/1.1
+Request received: GET /t HTTP/1.1
+Request received: GET /status HTTP/1.1
+Request received: GET /abc HTTP/1.1
+Request received: GET / HTTP/1.1
+Request received: GET / HTTP/1.1
+Request received: GET / HTTP/1.1
+Request received: GET /dashboard.html HTTP/1.1
+Request received: GET /status HTTP/1.1
+Request received: GET /abc HTTP/1.1
+Request received: GET /status HTTP/1.1
+Request received: GET / HTTP/1.1
+Request received: GET / HTTP/1.1
+Request received: GET /dashboard.html HTTP/1.1
+Request received: GET /status HTTP/1.1
+Request received: GET /abc HTTP/1.1
+Request received: GET /dashboard.html HTTP/1.1
+Request received: GET / HTTP/1.1
+Request received: GET /dashboard.html HTTP/1.1
+Request received: GET /dashboard.html%20status HTTP/1.1
+Request received: GET /dashboard.html%20/status HTTP/1.1
+Request received: GET /dashboard.html HTTP/1.1
+Request received: GET / HTTP/1.1
+Request received: GET /dashboard.html HTTP/1.1
+Request received: GET /status HTTP/1.1
+Request received: GET /abc HTTP/1.1
